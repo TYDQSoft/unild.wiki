@@ -116,9 +116,9 @@ Available Commands:
   Default Dynamic Alias is _DYNAMIC
 --debug,--enable-debug,--enabledebug
   Set the Debug Mode of the Output File(When in ELF File Format it is vaild).
---shared-library-name,--shared-libraryname,--sharedlibraryname
-  Set the ELF Format Shared Library Internal Name for Dynamic Linking(ELF Only)
---enable-ver,--enablever,--enable-version,--enableversion
-  Enable the Version of the ELF Format Files.
---help
-  Show the help of the unild.
+--shared-library-name,--shared-libraryname,--sharedlibraryname 
+  Set the ELF Format Shared Library Internal Name for Dynamic Linking(ELF Only)  
+--enable-ver,--enablever,--enable-version,--enableversion  
+  Enable the Version of the ELF Format Files.  
+--help  
+  Show the help of the unild.  
