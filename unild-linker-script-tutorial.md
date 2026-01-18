@@ -139,14 +139,14 @@ Secondly, you can use these four functions to the linker to analyze(Every functi
 5.keep/maintain/preserve(section match mask(...)),set the condition of the section to be linked and protect all sections conditioned from the deletion of the unused sections.  
 6.smart/useful(section match mask(...)),set the condition of the section to be linked and delete all sections conditioned but not used in the section.  
 For Example,A section could be written as with correct format:  
-`Section(.text,align=000,addr=0401000,read,write)  `
-`begin  `
- `absoffset(000)  `
- `*(.text.*)   `
- `align(0)  `
- `reloffset(000)  `
- `*(.text_n.*)  `
-`end;`  
+`Section(.text,align=000,addr=0401000,read,write)  `  
+`begin  `  
+ `absoffset(000)  `  
+ `*(.text.*)   `  
+ `align(0)  `  
+ `reloffset(000)  `  
+ `*(.text_n.*)  `  
+`end;`    
 Chapter 4. annotation  
 The unild software supports two types of the annotation,such as:  
 1.One-line Annotation,such as #,//  
@@ -162,23 +162,23 @@ Those two annotaion below is same:
  Linker Script(unild only)  
 */  
 This is a truly correct example of the Linker Script in unild,Please look it up and memorize these grammar.  
-`#Linker Script for unild  `
-`Entry(_start)  `
-`FileAlign(000)  `
-`Section(.text,align=8,read,execute)  `
-`begin  `
- `*(.text*)  `
-`end;  `
-`Section(.vectab,align=8,read,execute)  `
-`begin  `
- `*(.vectab*)  `
-`end;  `
-`Section(.rodata,align=8,read)  `
-`begin  `
- `*(.rodata*)  `
-`end;  `
-`Section(.data,align=8,read,write)  `
-`begin  `
- `*(.data*)  `
- `*(.bss*)  `
-`end; ` 
+`#Linker Script for unild  `  
+`Entry(_start)  `  
+`FileAlign(000)  `  
+`Section(.text,align=8,read,execute)  `  
+`begin  `  
+ `*(.text*)  `  
+`end;  `  
+`Section(.vectab,align=8,read,execute)  `  
+`begin  `  
+ `*(.vectab*)  `  
+`end;  `  
+`Section(.rodata,align=8,read)  `  
+`begin  `  
+ `*(.rodata*)  `  
+`end;  `  
+`Section(.data,align=8,read,write)  `  
+`begin  `  
+ `*(.data*)  `  
+ `*(.bss*)  `  
+`end; `   
