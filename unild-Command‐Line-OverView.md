@@ -1,4 +1,4 @@
-unild(universal linker editor) version 0.0.3    
+unild(universal linker editor) version 0.0.4    
 Commands:unild [parameters] (Linking commands and command values are not case-sensitive,while the value,file name and path not)    
 Tips 1:Implicit section will not be auto-generated in the file,cannot be linked in specified section.    
 Tips 2:Default is output an ELF Format File,but the ELF Format File Type should be specifiedbefore the linking stage start.    
@@ -124,7 +124,16 @@ Available Commands:
   Set the ELF Format Shared Library Internal Name for Dynamic Linking(ELF Only)    
 --enable-ver,--enablever,--enable-version,--enableversion    
   Enable the Version of the ELF Format Files.    
+--generate-version,--genversion    
+  Generate a version specified for the File(ELF File Format Only).    
+--generate-linker-sign,--gen-linker-sign    
+  Generate a sign of the linker(Automatically be unild version 0.0.4,ELF File Format Only)    
+--generate-custom-sign,--gen-custom-sign    
+  Generate a custom sign for the output file(ELF File Format Only)    
 --implicit-section-address,--implicitsection-address,--implicitsectionaddress    
   Enable the Implicit Section Changes with Section Name and its Address(Such as .hash,.gnu.hash,.dynsym,.dynstr,.dynamic,.got,.got.plt,any sort of .rela,.rel,.relr,except .symtab,.strtab,.shstrtab cannot to be changed).    
+--implicit-section-maxsize,--implicitsection-maxsize,--implicitsectionmaxsize    
+  Enable the Implicit Section Changes with Section Name and its Maximum Size(Such as .hash,.gnu.hash,.dynsym,.dynstr,.dynamic,.got,.got.plt,any sort of .rela,.rel,.relr,except .symtab,.strtab,.shstrtab cannot to be changed).    
 --help    
   Show the help of the unild.    
+    
